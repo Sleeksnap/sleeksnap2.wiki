@@ -1,6 +1,3 @@
-Features
-========
-
 This document will list the features planned for Sleeksnap 2.
 
 General/Core
